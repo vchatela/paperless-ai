@@ -64,5 +64,9 @@
       "@scarf/scarf",
       "better-sqlite3"
     ]
+  },
+  "overrides": {
+    "tar": "^8.0.0",
+    "node-gyp": "^13.2.0"
   }
 }
